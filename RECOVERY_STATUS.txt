@@ -1,17 +1,16 @@
 RECOVERY STATUS
 
-Recovered from project conversation summary:
-- DeveloperTools.asc and DeveloperTools.ash module names
-- gDebugRooms list
-- Searchable room list
-- Previous-room navigation
-- DT_OpenRoomNavigator()
-- Ctrl+X shortcut
+Recovered:
+- DeveloperTools.asc and DeveloperTools.ash module names and starter source
+- gDebugRooms.guf from Desktop (AGS exported GUI format version 2)
+- gDebugRooms layout, control names, dimensions, default visibility, and event handler names
+- Feature summary: gDebugRooms, searchable room list, previous-room navigation, DT_OpenRoomNavigator(), Ctrl+X
 
-Not recovered:
-- Actual .asc source
-- Actual .ash header declarations
-- GUI definition and control names
-- AGS version, tested game project, and build verification
+Still requires project-specific work:
+- Connect the imported GUI's GlobalScript event handlers to the module functions
+- Register room numbers and friendly names for each room to display
+- Confirm font slot 3 exists or assign fonts from the target game
+- Compile and verify in a clean test game before distribution
+- Export DeveloperTools as .scm from AGS Editor for easy import by other users
 
-This package is a documentation/recovery scaffold, not installable source code. Restore the missing files before use or submission.
+The GUI file is included. The module has not been tested in an AGS project.
