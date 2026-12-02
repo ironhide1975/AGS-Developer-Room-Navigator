@@ -1,0 +1,17 @@
+RECOVERY STATUS
+
+Recovered from project conversation summary:
+- DeveloperTools.asc and DeveloperTools.ash module names
+- gDebugRooms list
+- Searchable room list
+- Previous-room navigation
+- DT_OpenRoomNavigator()
+- Ctrl+X shortcut
+
+Not recovered:
+- Actual .asc source
+- Actual .ash header declarations
+- GUI definition and control names
+- AGS version, tested game project, and build verification
+
+This package is a documentation/recovery scaffold, not installable source code. Restore the missing files before use or submission.
